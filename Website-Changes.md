@@ -1,5 +1,5 @@
 ## Page Content
-* [ ] Apply changes on staging/development site if the changes are related to layout or page section update.
+* [x] Apply changes on staging/development site if the changes are related to layout or page section update.
 * [ ] Alternatively, create a backup via ManageWP or backup plugins.
 * [ ] Preview changes before publishing.
 * [ ] If the changes are page-specific, use proper CSS classes when adding CSS since it will likely effect other pages.
